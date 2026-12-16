@@ -14,6 +14,7 @@ Each folder pairs with a video that walks through the code line by line.
 ## Assignment Survival
 - [`error_fixes_demo.m`](assignment-survival/error_fixes_demo.m) — "Inner matrix dimensions must agree": the 3 causes and the `size()` habit that fixes them
 - [`session_start.m`](assignment-survival/session_start.m) — `clc; clear all; close all` and why stale state causes half your bugs
+-  **[Fix the Error — 6 exercises](assignment-survival/error_exercises.md)** — `*` vs `.*`, index bounds, reshape, shadowing, `readtable` header traps; worked solutions in [`error_exercises_solutions.m`](assignment-survival/error_exercises_solutions.m)
 
 ## Lab Workflows
 - [`readtable_workflow.m`](lab-workflows/readtable_workflow.m) — Excel/CSV → clean table → stats → report figure, with [`sample_lab_data.csv`](lab-workflows/sample_lab_data.csv) to practice on
