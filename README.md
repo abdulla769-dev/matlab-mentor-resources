@@ -22,6 +22,7 @@ Each folder pairs with a video that walks through the code line by line.
 ## MATLAB for Finance
 - [`compound_growth.m`](finance/compound_growth.m) — what $1,000 + $500/year becomes, assumptions stated
 - [`monte_carlo_futures.m`](finance/monte_carlo_futures.m) — 10,000 simulated futures instead of one misleading curve
+- **[Monte Carlo — 5 exercises](finance/monte_carlo_exercises.md)** — volatility drag, savings rate vs. return chasing, crash years; worked solutions in [`monte_carlo_exercises_solutions.m`](finance/monte_carlo_exercises_solutions.m)
 - *Education about modeling, not financial advice.*
 
 ## Ocean & Earth Data
