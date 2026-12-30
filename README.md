@@ -25,6 +25,9 @@ Each folder pairs with a video that walks through the code line by line.
 - **[Monte Carlo — 5 exercises](finance/monte_carlo_exercises.md)** — volatility drag, savings rate vs. return chasing, crash years; worked solutions in [`monte_carlo_exercises_solutions.m`](finance/monte_carlo_exercises_solutions.m)
 - *Education about modeling, not financial advice.*
 
+## Statistics for Lab Reports
+- **[ANOVA — 5 exercises](statistics/anova_exercises.md)** — run it, check F by hand, write the report sentence (and the one you must not write); unequal group sizes and which-function decisions; worked solutions in [`anova_exercises_solutions.m`](statistics/anova_exercises_solutions.m)
+
 ## Ocean & Earth Data
 - [`netcdf_sst_map.m`](ocean-data/netcdf_sst_map.m) — read a NetCDF file and draw an honest sea-surface-temperature map with units
 
